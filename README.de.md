@@ -20,11 +20,16 @@ Frühes Grundgerüst (Pre-Alpha): Das Workspace baut, und die Tests laufen in de
 
 Nichts davon ist bisher umgesetzt: Jeder Punkt ist eine offene Aufgabe in `docs/issues/`.
 
+## Klassische Beispiele (analytisches Referenzmodell)
+
+`antena example dipole|yagi3|jpole MHZ [--svg DATEI]` gibt Maße, Eingangsimpedanz, Richtfaktor und Vor-Rück-Verhältnis aus und schreibt die Polardiagramme der E- und H-Ebene als SVG. Das Modell (Dipole mit sinusförmigem Strom, Methode der induzierten EMK) wird in den Tests mit bekannten analytischen Ergebnissen geprüft; `docs/VALIDATION.md` nennt, was validiert ist und was nicht.
+
 ## Bauen und testen
 
 ```bash
 cargo test --workspace
 cargo run -p antena-cli -- dipole 14.2
+cargo run -p antena-cli -- example yagi3 144 --svg yagi3.svg
 ```
 
 ## Mitmachen

@@ -20,11 +20,16 @@ Scheletro iniziale (pre-alfa): il workspace compila e i test passano in CI. Ogni
 
 Nulla di tutto ciò è ancora implementato: ogni voce è un compito aperto in `docs/issues/`.
 
+## Esempi classici (modello analitico di riferimento)
+
+`antena example dipole|yagi3|jpole MHZ [--svg FILE]` stampa le dimensioni, l'impedenza d'ingresso, la direttività e il rapporto avanti/indietro, e scrive i diagrammi polari dei piani E e H in SVG. Il modello (dipoli a corrente sinusoidale, metodo della f.e.m. indotta) è verificato nei test rispetto a risultati analitici noti; `docs/VALIDATION.md` indica cosa è validato e cosa no.
+
 ## Compilare e testare
 
 ```bash
 cargo test --workspace
 cargo run -p antena-cli -- dipole 14.2
+cargo run -p antena-cli -- example yagi3 144 --svg yagi3.svg
 ```
 
 ## Contribuire

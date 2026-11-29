@@ -20,11 +20,16 @@ Squelette précoce (pré-alpha) : le workspace compile et les tests passent en C
 
 Rien de tout cela n’est encore implémenté : chaque point est une tâche ouverte dans `docs/issues/`.
 
+## Exemples classiques (modèle analytique de référence)
+
+`antena example dipole|yagi3|jpole MHZ [--svg FICHIER]` affiche les dimensions, l'impédance d'entrée, la directivité et le rapport avant/arrière, et écrit les diagrammes polaires des plans E et H en SVG. Le modèle (dipôles à courant sinusoïdal, méthode de la f.é.m. induite) est vérifié dans les tests par rapport à des résultats analytiques connus ; `docs/VALIDATION.md` indique ce qui est validé et ce qui ne l'est pas.
+
 ## Compiler et tester
 
 ```bash
 cargo test --workspace
 cargo run -p antena-cli -- dipole 14.2
+cargo run -p antena-cli -- example yagi3 144 --svg yagi3.svg
 ```
 
 ## Contribuer

@@ -20,11 +20,16 @@ Korai váz (pre-alfa): a workspace lefordul, a tesztek a CI-ben lefutnak. Minden
 
 Ezek közül még semmi sincs megvalósítva: minden pont nyitott feladat a `docs/issues/` mappában.
 
+## Klasszikus példák (analitikus referenciamodell)
+
+Az `antena example dipole|yagi3|jpole MHZ [--svg FÁJL]` kiírja a méreteket, a bemeneti impedanciát, az irányítottságot és az elő-hátsó viszonyt, és SVG-ként megírja az E- és H-síkú polárdiagramokat. A modellt (szinuszos áramú dipólusok, indukált elektromotoros erő módszere) a tesztek ismert analitikus eredményekkel vetik össze; a `docs/VALIDATION.md` megmondja, mi van validálva és mi nem.
+
 ## Fordítás és tesztelés
 
 ```bash
 cargo test --workspace
 cargo run -p antena-cli -- dipole 14.2
+cargo run -p antena-cli -- example yagi3 144 --svg yagi3.svg
 ```
 
 ## Közreműködés

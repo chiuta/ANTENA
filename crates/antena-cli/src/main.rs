@@ -1,3 +1,4 @@
+use antena_core::examples::{EXAMPLES, report};
 use antena_core::{half_wave_dipole_m, parse_gw};
 
 fn main() {
@@ -20,11 +21,33 @@ fn main() {
                 std::process::exit(1);
             }
         },
+        ["example", name, mhz] => example(name, mhz, None),
+        ["example", name, mhz, "--svg", file] => example(name, mhz, Some(file)),
         _ => usage(),
     }
 }
 
-fn usage() {
-    eprintln!("usage: antena dipole MHZ | gw \"GW ...\" | --version");
+/// Print the report of a classic example; optionally write the polar diagrams as SVG.
+fn example(name: &str, mhz: &str, svg: Option<&str>) {
+    let Ok(f) = mhz.parse::<f64>() else { usage() };
+    if f <= 0.0 {
+        usage();
+    }
+    let Some(r) = report(name, f) else { usage() };
+    print!("{}", r.text);
+    if let Some(path) = svg {
+        if let Err(e) = std::fs::write(path, r.svg) {
+            eprintln!("{path}: {e}");
+            std::process::exit(1);
+        }
+        println!("pattern written to {path}");
+    }
+}
+
+fn usage() -> ! {
+    eprintln!(
+        "usage: antena dipole MHZ | gw \"GW ...\" | example {} MHZ [--svg FILE] | --version",
+        EXAMPLES.join("|")
+    );
     std::process::exit(2);
 }

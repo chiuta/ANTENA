@@ -20,11 +20,16 @@ Schelet timpuriu (pre-alfa): workspace-ul se compilează, iar testele trec în C
 
 Nimic din asta nu este implementat încă: fiecare punct este o sarcină deschisă în `docs/issues/`.
 
+## Exemple clasice (model analitic de referință)
+
+`antena example dipole|yagi3|jpole MHZ [--svg FIȘIER]` afișează dimensiunile, impedanța de intrare, directivitatea și raportul față-spate și scrie diagramele polare în planurile E și H ca SVG. Modelul (dipoli cu curent sinusoidal, metoda EMF indusă) este verificat în teste față de rezultate analitice cunoscute; `docs/VALIDATION.md` spune ce este validat și ce nu.
+
 ## Compilare și testare
 
 ```bash
 cargo test --workspace
 cargo run -p antena-cli -- dipole 14.2
+cargo run -p antena-cli -- example yagi3 144 --svg yagi3.svg
 ```
 
 ## Contribuie

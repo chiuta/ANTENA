@@ -2,6 +2,11 @@
 //!
 //! Basis: NEC-2 manual (LLNL, public), free-space wavelength.
 
+pub mod array;
+pub mod complex;
+pub mod examples;
+pub mod special;
+
 use std::fmt;
 
 /// Speed of light in vacuum, m/s.
