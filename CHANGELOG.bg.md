@@ -1,0 +1,14 @@
+# Дневник на промените
+
+[English](CHANGELOG.md) · [Română](CHANGELOG.ro.md) · [Français](CHANGELOG.fr.md) · [Italiano](CHANGELOG.it.md) · [Español](CHANGELOG.es.md) · [Português](CHANGELOG.pt.md) · [Deutsch](CHANGELOG.de.md) · [Magyar](CHANGELOG.hu.md) · [Українська](CHANGELOG.uk.md) · [Romani čhib](CHANGELOG.rmy.md) · [Türkçe](CHANGELOG.tr.md) · [Qırımtatarca](CHANGELOG.crh.md) · [Русский](CHANGELOG.ru.md) · [Српски](CHANGELOG.sr.md) · [Slovenčina](CHANGELOG.sk.md) · **Български** · [Hrvatski](CHANGELOG.hr.md) · [Ελληνικά](CHANGELOG.el.md) · [ייִדיש](CHANGELOG.yi.md) · [Čeština](CHANGELOG.cs.md) · [Polski](CHANGELOG.pl.md) · [Հայերեն](CHANGELOG.hy.md) · [Русиньскый язык](CHANGELOG.rue.md) · [Shqip](CHANGELOG.sq.md) · [Македонски](CHANGELOG.mk.md) · [Esperanto](CHANGELOG.eo.md) · [Latina](CHANGELOG.la.md)
+
+Формат: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · [SemVer](https://semver.org/).
+
+## [Unreleased]
+
+### Променено
+- CONTRIBUTING, CODE_OF_CONDUCT, SECURITY и CLEANROOM вече са пълни едноезични документи на всичките осем езика (преди бяха двуезични – английски/румънски).
+- README на английски, румънски, френски, италиански, испански, португалски, немски и унгарски: нов раздел „Планиран обхват“ (изведен от `docs/issues/`) и дати по ISO.
+
+### Добавено
+- Скелет на работното пространство (0.1.0-alpha.1): `antena-core` с тестван начален модул, `antena-cli`, CI, документи за сътрудниците и първите десет задачи (`docs/issues/`).
