@@ -49,6 +49,7 @@ Verificări rulate local (18 dec. 2026):
 
 - cargo fmt --check, cargo clippy --workspace --all-targets -D warnings și cargo test --workspace: ok (toolchain stable 1.97.0).
 - `cargo audit`: rulat, 0 vulnerabilități — vezi secțiunea „Audit dependențe” de mai jos; dependențele sunt urmărite și prin Dependabot.
+- Calitatea paginii `index.html`, măsurată cu Lighthouse 12.8.2 (emulare mobilă, rețea 4G încetinită, server local fără compresie): **Performanță 97 · Accesibilitate 100 · Bune practici 100 · SEO 92**. Singurul audit picat este `robots-txt`: CSP-ul strict (`default-src 'none'`, fără `connect-src`) împiedică Lighthouse să descarce `robots.txt`; CSP-ul nu a fost relaxat pentru scor. Aceleași cifre apar în dialogul „Calitate și securitate” al aplicației (`index.html?calitate` sau `#calitate`).
 - Raportarea vulnerabilităților: vezi [SECURITY.md](SECURITY.md) (alexio@trom.tf).
 
 ## Audit dependențe
