@@ -48,5 +48,13 @@ Trade-free: no tracking, no ads. If it is useful, you can support the author: ht
 Verificări rulate local (18 dec. 2026):
 
 - cargo fmt --check, cargo clippy --workspace --all-targets -D warnings și cargo test --workspace: ok (toolchain stable 1.97.0).
-- `cargo audit`: nerulat (nu este instalat în mediul de verificare); dependențele sunt urmărite prin Dependabot.
+- `cargo audit`: rulat, 0 vulnerabilități — vezi secțiunea „Audit dependențe” de mai jos; dependențele sunt urmărite și prin Dependabot.
 - Raportarea vulnerabilităților: vezi [SECURITY.md](SECURITY.md) (alexio@trom.tf).
+
+## Audit dependențe
+
+Verificat la 18 dec. 2026 cu `cargo audit` 0.23.0, față de baza de advisory-uri RustSec (1662 advisory-uri, commit `advisory-db` `d1dd20e`):
+
+- `cargo audit -f Cargo.lock`: **0 vulnerabilități, 0 avertismente** (cod de ieșire 0).
+- 2 crate-uri scanate: propriile `antena-core` și `antena-cli` ale workspace-ului. `Cargo.lock` nu conține dependențe din crates.io sau git, deci nu era nimic de actualizat (`cargo update` nu a fost necesar) și nu există upgrade-uri majore în așteptare.
+- Rezultatul acoperă doar `Cargo.lock`-ul actual: rulează din nou `cargo audit -f Cargo.lock` la fiecare dependență adăugată sau actualizată.
