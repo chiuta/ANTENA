@@ -35,6 +35,23 @@ Lee `CONTRIBUTING.md`, elige una tarea con la etiqueta `good first issue` en `do
 
 Escrita a partir de especificaciones públicas y manuales; no se ha copiado código fuente de terceros (véase `CLEANROOM.md`).
 
+<!-- fff:quality:start -->
+## Calidad y seguridad
+
+**Lighthouse** (2026-12-18; v12.8.2; emulación móvil, servidor local sin compresión): rendimiento 97 · accesibilidad 100 · prácticas recomendadas 100 · SEO 92.
+
+Las puntuaciones se midieron en un servidor local sin compresión; en otros servidores los resultados pueden variar.
+
+**Página de calidad en vivo:** añada `?calitate` a la dirección de la página (o `#calitate` tras ella) para ver los círculos de puntuación, las comprobaciones de rendimiento medidas en su propio navegador y las comprobaciones de seguridad (HTTPS, Content-Security-Policy, cookies, hosts de terceros y más).
+
+- **Content-Security-Policy:** la página declara una política estricta para los scripts, que no permite ni `unsafe-inline` ni `unsafe-eval`.
+- **Sin conexiones externas declaradas:** la página no declara ningún host de salida (egress: none).
+- **Notificación de vulnerabilidades:** véase `SECURITY.md`.
+- **Actualizaciones de dependencias:** Dependabot está activado (`.github/dependabot.yml`).
+
+Los detalles de las últimas comprobaciones (formato, linting, pruebas, auditoría de dependencias) están en el README principal.
+<!-- fff:quality:end -->
+
 ## Licencia
 
 Apache-2.0 — Copyright (c) 2026 Alexandru-Ionuț Chiuță (Alexio).
