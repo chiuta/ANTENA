@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "antena",
   "name": "ANTENA — NEC-2-compatible wire antenna solver (method of moments) with a browser front end",
-  "version": "0.1.0-alpha.1",
-  "updated": "2026-11-22",
+  "version": "0.1.0-alpha.2",
+  "updated": "2026-12-26",
   "description": "NEC-2-compatible wire antenna solver (method of moments) with a browser front end",
   "egress": [],
   "permissions": [
@@ -12,7 +12,7 @@
   ],
   "storageKeys": [],
   "sizeBytes": 278769,
-  "sha256": "7678d7d6e65fa18a2237982529836fd53b797a8234e78330eb63ad51641e68d4",
+  "sha256": "f503553a6edf49659a1c487f896b7491caffb8f4a26f95273d10ef77784e24bb",
   "csp": {
     "present": true,
     "directives": {

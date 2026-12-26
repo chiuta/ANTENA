@@ -2,7 +2,7 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-Versiune: 0.1.0-alpha.1 · Ultima actualizare: 2026-11-22
+Versiune: 0.1.0-alpha.2 · Ultima actualizare: 2026-12-26
 
 🌐 https://antena.chiuta.ro
 
@@ -26,6 +26,14 @@ Nimic din asta nu este implementat încă: fiecare punct este o sarcină deschis
 cargo test --workspace
 cargo run -p antena-cli -- dipole 14.2
 ```
+
+## Verificarea unei versiuni noi
+
+```bash
+cargo run -p antena-cli -- check-update
+```
+
+Este singura comandă care folosește rețeaua și doar când o scrii tu: întreabă `api.github.com` dacă există o versiune mai nouă (GitHub îți vede adresa IP), afișează răspunsul și nu descarcă și nu instalează nimic. Are nevoie de `curl`.
 
 ## Contribuie
 

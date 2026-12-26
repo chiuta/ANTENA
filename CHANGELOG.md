@@ -6,8 +6,17 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · [SemVer](htt
 
 ## [Unreleased]
 
+## [0.1.0-alpha.2] - 2026-12-26
+
+### Added
+- `antena check-update`: asks `api.github.com` whether a newer version exists. It runs only when you type it, says beforehand which host it contacts, and downloads or installs nothing. It uses the system `curl`; `antena-core` stays free of networking.
+
 ### Changed
 - Published page: canonical address, sharing tags (Open Graph, Twitter card), structured data (JSON-LD), a referrer policy, `robots.txt` and `sitemap.xml`.
+
+## [0.1.0-alpha.1] - 2026-11-19
+
+### Changed
 - CONTRIBUTING, CODE_OF_CONDUCT, SECURITY and CLEANROOM are now complete, single-language documents in all eight languages (they were bilingual English/Romanian).
 - README in English, Romanian, French, Italian, Spanish, Portuguese, German and Hungarian: new “Planned scope” section (derived from `docs/issues/`) and ISO dates.
 

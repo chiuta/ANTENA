@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · **Deutsch** · [Magyar](README.hu.md)
 
-Version: 0.1.0-alpha.1 · Letzte Aktualisierung: 2026-11-14
+Version: 0.1.0-alpha.2 · Letzte Aktualisierung: 2026-12-26
 
 🌐 https://antena.chiuta.ro
 

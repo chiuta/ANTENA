@@ -4,11 +4,11 @@ version = 4
 
 [[package]]
 name = "antena-cli"
-version = "0.1.0-alpha.1"
+version = "0.1.0-alpha.2"
 dependencies = [
  "antena-core",
 ]
 
 [[package]]
 name = "antena-core"
-version = "0.1.0-alpha.1"
+version = "0.1.0-alpha.2"
